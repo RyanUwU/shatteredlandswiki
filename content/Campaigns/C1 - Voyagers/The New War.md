@@ -1,5 +1,3 @@
-# The New War
-
 ## Campaign Overview
 
 The New War represents the final major act of the campaign, beginning with the second Sentient invasion and culminating in the destruction of the universe.
