@@ -4,7 +4,7 @@ The New War represents the final major act of the campaign, beginning with the s
 
 The campaign explores identity, autonomy, historical suffering, vengeance and the right of an individual to determine their own existence.
 
-The campaign has two distinct endings:
+	The campaign has two distinct endings:
 
 - **The Perceived Ending:** The party defeats Virsa, ends the New War and prevents her from rewriting reality.
     

@@ -111,5 +111,6 @@ The main specification is that there is but one "True God", Celestia, and all po
 There are no class, race or background restrictions with this campaign, but if it wasn't obvious by the rest of the frame, don't have a Hells loyalist in a party destined to defeat them 😛
 
 ## Maps
-Later on I will have a more specific map for the City itself but as of current a map of the continent can be found on the index page.
-The city of Los is just off the most Northern shore in the center of the continent.![[Untitled.svg|401]]
+![[Los_WithBlades.png]]
+The City itself but as of current a map of the continent can be found on the index page.
+The city of Los is just off the most Northern shore in the center of the continent.
