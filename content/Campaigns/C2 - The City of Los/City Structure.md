@@ -3,6 +3,8 @@ publish: "true"
 ---
 # LOS
 
+> For campaign expectations, character creation and rules, see [[Campaigns/C2 - The City of Los/old/Campaign Frame]].
+
 ## The Floating City
 
 Los is a city unlike anything else in the world.
@@ -12,6 +14,8 @@ It is enormous, a city so large that entire regions of it can pass beneath you w
 Los was not built simply to be a place to live.
 
 It was built for a purpose.
+
+Formerly part of Tellos, Los uprooted its city centre and took to the skies.
 
 Following the destruction caused by the Spine, the city became one of the greatest centres of research, engineering and military strategy in the known world. Its people are working towards one goal:
 
@@ -55,7 +59,7 @@ The One Above Haven is also where much of the city's wealth and political influe
 
 It is one of the few parts of Los that still resembles the old elven civilisation that existed before the Spine.
 
-Expect grand architecture, gardens, ancient relics, beautiful halls and families who have lived with wealth and influence for generations.
+Expect towering crystalline buildings, gardens, ancient relics, beautiful halls and families who have lived with wealth and influence for generations.
 
 The Council oversees the city's major institutions and makes decisions concerning the Continuance, the military, resources and the future of Los.
 
@@ -71,11 +75,13 @@ This is where the greatest technological advances in Los are made.
 
 Magic and machinery are used alongside one another throughout Haven, and it is common to see enormous laboratories, workshops and research facilities operating alongside universities, government buildings and residential districts.
 
-Much of the work surrounding the Mechanus happens here.
+Much of the work surrounding the [[#THE MECHANUS|Mechanus]] happens here. Haven retains a Victorian steampunk aesthetic, with brass machinery and magically infused buildings.
 
 Haven is also where many of the city's most important organisations are based.
 
 There are departments dedicated to the construction of the Mechanus, the production of Modrons, magical research, energy production and the study of whatever will eventually control the machine.
+
+For character roles and magical restrictions, see [[Campaigns/C2 - The City of Los/old/Campaign Frame#Character Guidelines|Character Guidelines]].
 
 The people of Haven tend to believe that **knowledge is the most important resource Los possesses.**
 
@@ -91,7 +97,7 @@ This is where many of the city's labourers, adventurers, soldiers, mechanics, me
 
 It is considerably more chaotic than Haven.
 
-Markets, workshops, taverns, barracks and warehouses are everywhere, and this is where most people coming into Los from the world below will first find themselves.
+Markets, workshops, taverns, barracks, warehouses and arrival ports are everywhere, and this is where most people coming into Los from the world below will first find themselves.
 
 The Upper Rim is also where many expeditions begin.
 
@@ -113,6 +119,8 @@ Huge agricultural areas stretch across the Plate, alongside livestock farms, ref
 
 Los regularly needs to collect water from the world below, with enormous mechanical systems capable of collecting and processing water for drinking, farming and industrial use.
 
+The Plate also contains heavy industrial workshops producing components for the [[#MODRONS|Modrons]] and Mechanus, alongside the machinery and propellers that keep Los airborne. Its industrial districts have a diesel-punk and religious character.
+
 The Plate is not particularly glamorous.
 
 It is, however, incredibly important.
@@ -131,7 +139,7 @@ Without the Plate, Los stops functioning.
 
 The Rocks are the Undercity of Los.
 
-They exist beneath the main city and are made largely from the remnants of everything Los has discarded over the years.
+They exist beneath the main city, incorporating the original ground uplifted from Tellos and the remnants of everything Los has discarded over the years.
 
 Broken machinery.
 
@@ -169,7 +177,7 @@ Its intended purpose is simple:
 
 > **To imprison Hellus.**
 
-The actual process of achieving this is considerably more complicated.
+The actual process of achieving this is considerably more complicated. The [[#Directorate of Primus|Directorate of Primus]] researches its intended controlling intelligence, while the [[#Directorate of Divine Engineering|Directorate of Divine Engineering]] develops the Divine Lattice.
 
 The Mechanus combines engineering, magic, planar theory and technologies that have never existed before.
 
@@ -187,7 +195,7 @@ One of the most visible signs of Los' technological progress is the creation of 
 
 Modrons are artificial beings created to assist with the construction and maintenance of the Mechanus.
 
-They are built in specialised facilities throughout Haven and are becoming increasingly sophisticated.
+Their components are manufactured in industrial facilities on the Plate, while they are assembled and developed in specialised facilities throughout Haven and are becoming increasingly sophisticated.
 
 Different Modrons perform different functions, and they operate according to strict hierarchies.
 
@@ -213,7 +221,7 @@ Los therefore has entire organisations dedicated to finding, refining and distri
 
 These include magical materials, elemental energy, celestial remnants and other sources that are considerably less straightforward.
 
-Energy is one of the city's most valuable resources.
+Energy is one of the city's most valuable resources. The [[#Directorate of Fuel|Directorate of Fuel]] oversees energy provision.
 
 A shortage could affect everything from the city's ability to fly to the progress of the Mechanus.
 
@@ -339,7 +347,7 @@ And somewhere in the middle of all of this is a name that is becoming increasing
 
 Los is governed by the **Council of Mackerbia**, an assembly formed from the surviving elven houses and the powers that helped establish the city.
 
-The Council sits within **The One Above Haven**, where it determines the overall direction of Los and, most importantly, decides how the city's resources are used in pursuit of the **Continuance**.
+The Council sits within [[#The One Above Haven|The One Above Haven]], where it determines the overall direction of Los and, most importantly, decides how the city's resources are used in pursuit of the **Continuance**.
 
 The Council does not directly manage the farms, factories, armies or research facilities of Los. Instead, authority is divided into a hierarchy:
 
@@ -351,9 +359,9 @@ The Council does not directly manage the farms, factories, armies or research fa
 ↓  
 **Departments**  
 ↓  
-**Bureaus**  
-↓  
-**District Authorities**
+**Bureaus**
+
+District Authorities operate locally under the appropriate Directorates.
 
 The Council decides what Los needs to accomplish, the High Seats oversee the major areas of government, and the Directorates organise the actual work required to achieve those goals.
 
@@ -425,7 +433,7 @@ Each High Seat oversees several specialised Directorates, with each Directorate 
 
 These are large organisations with their own leadership, researchers, workers, budgets and internal politics.
 
-## HIGH SEAT OF WAR
+## Directorates of War
 
 ### Directorate of Military Affairs
 
@@ -445,7 +453,7 @@ Responsible for weapons, armour, fortifications and the city's defensive systems
 
 ---
 
-# HIGH SEAT OF PROVISION
+## Directorates of Provision
 
 ### Directorate of Agriculture
 
@@ -465,7 +473,7 @@ Controls internal and external trade, merchants, major contracts and the movemen
 
 ---
 
-# HIGH SEAT OF INDUSTRY
+## Directorates of Industry
 
 ### Directorate of Manufacturing
 
@@ -487,7 +495,7 @@ This Directorate also has a reputation for being extremely bureaucratic.
 
 ---
 
-# HIGH SEAT OF ARCANA
+## Directorates of Arcana
 
 ### Directorate of Magical Research
 
@@ -499,7 +507,7 @@ Studies the planes and how they interact with Los and the Mechanus.
 
 ### Directorate of Celestial Research
 
-Studies the remnants of Celestia and attempts to understand and utilise surviving celestial energies.
+Studies celestial remnants and attempts to understand and utilise surviving celestial energies.
 
 ### Directorate of Infernal Research
 
@@ -515,7 +523,7 @@ Works alongside Industry and the Mechanus project to combine magic with machiner
 
 ---
 
-# HIGH SEAT OF THE MECHANUS
+## Directorates of The Mechanus
 
 This is where the most important Directorates for the campaign sit.
 
@@ -532,6 +540,8 @@ Responsible for creating the Modrons.
 It contains the Modron Design Department, Logic Department, Soul Integration Department, Behavioural Department, Testing Department and Production Department.
 
 ### Directorate of Primus
+
+See also [[Campaigns/C2 - The City of Los/old/Campaign Frame#BLISSFUL IGNORANCE|Blissful Ignorance]] for the distinction between player and character knowledge.
 
 Responsible for research into the intelligence that will eventually control the Mechanus.
 
@@ -553,11 +563,11 @@ The Directorate of Fuel is becoming one of the most politically important organi
 
 ---
 
-# HIGH SEAT OF CIVIC ORDER
+## Directorates of Civic Order
 
 ### Directorate of Law
 
-Responsible for policing and criminal investigations.
+Responsible for policing and criminal investigations, including the Los Enforcers described in [[Campaigns/C2 - The City of Los/old/Campaign Frame#PEACEKEEPING AND ENFORCERS|Peacekeeping and Enforcers]].
 
 ### Directorate of Courts
 
@@ -577,7 +587,7 @@ Deals with threats from within Los, including political extremism, sabotage and 
 
 ---
 
-# HIGH SEAT OF CONTINUANCE
+## Directorates of Continuance
 
 This High Seat is deliberately more difficult to understand.
 
@@ -631,7 +641,7 @@ The Directorate of Modron Production might distrust the Directorate of Primus be
 
 The Directorate of Provision might resent the Mechanus because its demands for materials constantly interfere with food production.
 
-The Directorate of Civic Order might believe everyone else is dangerously irresponsible.
+The High Seat of Civic Order might believe everyone else is dangerously irresponsible.
 
 And the Directorate of Continuance probably knows things about all of them that nobody else does.
 
@@ -669,7 +679,7 @@ Each section of Los has its own local authority responsible for managing everyda
 
 They handle housing, local security, markets, sanitation, transport, food distribution and local disputes.
 
-They answer to the appropriate Directorates but have some freedom to manage their own districts.
+They answer to the appropriate Directorates but have some freedom to manage their own districts. They are local administrative bodies rather than a universal subdivision of every Bureau.
 
 This becomes increasingly complicated as you move down the city.
 
@@ -683,7 +693,7 @@ The Rocks are effectively outside the system.
 
 ---
 
-# THE ROCKS
+# GOVERNANCE OF THE ROCKS
 
 The Rocks are not officially governed by Los.
 
@@ -728,7 +738,7 @@ Specialised divisions within each Directorate.
 **Bureaus**  
 The people handling the actual day-to-day administration.
 
-↓
+Alongside this hierarchy:
 
 **District Authorities**  
 The people managing individual areas of Los.
